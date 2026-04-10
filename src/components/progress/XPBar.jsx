@@ -1,0 +1,1 @@
+export default function XPBar({ value, total, label }) { const width = total ? Math.min(100, Math.round((value / total) * 100)) : 0; return <div className="xp-block"><div className="row-between small-row"><span>{label}</span><span>{value} / {total} XP</span></div><div className="xp-track"><div className="xp-fill" style={{ width: `${width}%` }} /></div></div>; }

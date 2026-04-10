@@ -1,0 +1,1 @@
+export default function HabitCard({ habit, onToggle }) { return <button className={`habit-card ${habit.done ? 'done' : ''}`} onClick={() => onToggle(habit.id)}><div className="habit-index">{habit.icon}</div><div className="habit-copy"><strong>{habit.title}</strong><span>{habit.subtitle}</span></div><div className="habit-meta">+{habit.xp}</div></button>; }
